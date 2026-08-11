@@ -1,8 +1,9 @@
 package com.example.ttf.presentation.home.mealSection
 
-import androidx.compose.runtime.Composable
 
-@Composable
-fun MealType(){
-
+enum class MealType{
+    BREAKFAST,
+    LUNCH,
+    DINNER,
+    SNACKS
 }

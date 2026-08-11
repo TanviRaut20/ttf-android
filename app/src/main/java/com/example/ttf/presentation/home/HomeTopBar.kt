@@ -49,7 +49,7 @@ fun HomeTopBar() {
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 Text(
-                    text = "Good Morning",
+                    text = "Good Morning,",
                     style = MaterialTheme.typography.titleMedium
                 )
 
@@ -67,7 +67,7 @@ fun HomeTopBar() {
                         shape = RoundedCornerShape(20.dp)
                     )
                     .background(
-                        MaterialTheme.colorScheme.secondary,
+                        MaterialTheme.colorScheme.background,
                         shape = RoundedCornerShape(20.dp)
                     ),
                 contentAlignment = Alignment.Center
