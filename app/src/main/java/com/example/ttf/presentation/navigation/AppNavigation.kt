@@ -4,8 +4,12 @@ import androidx.compose.runtime.Composable
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.example.ttf.data.model.sampleData.getHeaderImage
+import com.example.ttf.data.model.sampleData.getRecipesForMeal
 import com.example.ttf.presentation.home.HomeScreen
+import com.example.ttf.presentation.home.mealSection.MealType
 import com.example.ttf.presentation.profile.ProfileScreen
+import com.example.ttf.presentation.recipeListScreen.RecipeListScreen
 
 @Composable
 fun AppNavigation(){
@@ -16,7 +20,33 @@ fun AppNavigation(){
         startDestination = "home"
     ){
         composable("home"){
-            HomeScreen()
+            HomeScreen(
+                onMealClick = { mealType ->
+                    navController.navigate("recipes/${mealType}")
+                }
+            )
+        }
+
+        composable(
+            "recipes/{mealType}"
+        ) { backStackEntry ->
+
+            val mealType = backStackEntry.arguments?.getString("mealType")?.let { MealType.valueOf(it) }
+
+            if (mealType != null){
+                RecipeListScreen(
+                    mealType = mealType,
+                    recipes = getRecipesForMeal(mealType),
+                    headerImage = getHeaderImage(mealType),
+                    onBackClick = {
+                        navController.popBackStack()
+                    },
+                    onRecipeClick = { recipe ->
+
+                    }
+                )
+            }
+
         }
 
         composable("profile"){

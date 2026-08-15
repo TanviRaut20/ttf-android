@@ -14,7 +14,9 @@ import com.example.ttf.data.model.Meal
 import com.example.ttf.ui.theme.Dimens
 
 @Composable
-fun MealSection() {
+fun MealSection(
+    onMealClick:(MealType) -> Unit
+) {
 
     val meals = listOf(
 
@@ -52,38 +54,48 @@ fun MealSection() {
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
         Row(
-            modifier = Modifier.fillMaxWidth()
+            modifier = Modifier
+                .fillMaxWidth()
                 .padding(start = Dimens.PaddingSmall, end = Dimens.PaddingSmall),
             horizontalArrangement = Arrangement.spacedBy(16.dp)
         ) {
             MealCard(
                 meal = meals[0],
                 modifier = Modifier.weight(1f),
-                onClick = {}
+                onClick = {
+                    onMealClick(meals[0].type)
+                }
             )
 
             MealCard(
                 meal = meals[1],
                 modifier = Modifier.weight(1f),
-                onClick = {}
+                onClick = {
+                    onMealClick(meals[1].type)
+                }
             )
         }
 
         Row(
-            modifier = Modifier.fillMaxWidth()
+            modifier = Modifier
+                .fillMaxWidth()
                 .padding(start = Dimens.PaddingSmall, end = Dimens.PaddingSmall),
             horizontalArrangement = Arrangement.spacedBy(16.dp)
         ) {
             MealCard(
                 meal = meals[2],
                 modifier = Modifier.weight(1f),
-                onClick = {}
+                onClick = {
+                    onMealClick(meals[2].type)
+                }
             )
 
             MealCard(
                 meal = meals[3],
                 modifier = Modifier.weight(1f),
-                onClick = {}
+                onClick = {
+                    onMealClick(meals[3].type)
+                }
             )
         }
     }

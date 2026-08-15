@@ -6,7 +6,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
@@ -18,12 +17,15 @@ import androidx.compose.ui.tooling.preview.Preview
 import com.example.ttf.R
 import com.example.ttf.data.model.FitnessTip
 import com.example.ttf.presentation.home.mealSection.MealSection
+import com.example.ttf.presentation.home.mealSection.MealType
 import com.example.ttf.presentation.navigation.TTFBottomBar
 import com.example.ttf.ui.theme.Dimens
 import com.example.ttf.ui.theme.TTFTheme
 
 @Composable
-fun HomeScreen() {
+fun HomeScreen(
+    onMealClick: (MealType) -> Unit
+) {
 
     val fitnessTipsList = listOf(
         FitnessTip(
@@ -71,13 +73,15 @@ fun HomeScreen() {
                 Text(
                     modifier = Modifier.padding(Dimens.PaddingMedium),
                     text = stringResource(R.string.what_are_you_eating),
-                    style = MaterialTheme.typography.headlineMedium,
+                    style = MaterialTheme.typography.headlineSmall,
                     fontWeight = FontWeight.Bold
                 )
             }
 
             item {
-                MealSection()
+                MealSection(
+                    onMealClick = onMealClick
+                )
                 Spacer(modifier = Modifier.height(Dimens.PaddingSmall))
             }
 
@@ -85,7 +89,7 @@ fun HomeScreen() {
                 Text(
                     modifier = Modifier.padding(Dimens.PaddingMedium),
                     text = stringResource(R.string.fitness_tips),
-                    style = MaterialTheme.typography.headlineMedium,
+                    style = MaterialTheme.typography.headlineSmall,
                     fontWeight = FontWeight.Bold
                 )
             }
@@ -109,6 +113,10 @@ fun HomeScreen() {
 @Composable
 fun HomeScreenPreview(){
     TTFTheme {
-        HomeScreen()
+        HomeScreen(
+            onMealClick = {
+
+            }
+        )
     }
 }
