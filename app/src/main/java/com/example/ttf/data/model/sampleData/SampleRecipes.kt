@@ -29,7 +29,12 @@ val sampleRecipes = listOf(
         listOf("high protein", "low calories"),
         30,
         250,
-        MealType.BREAKFAST
+        MealType.BREAKFAST,
+        yogurt_bowl_ingredients,
+        sampleSteps,
+        sampleProTip,
+        sampleDescription,
+        28
     ),
     Recipe(
         2,
@@ -38,7 +43,12 @@ val sampleRecipes = listOf(
         listOf("High Protein", "Quick"),
         15,
         200,
-        MealType.BREAKFAST
+        MealType.BREAKFAST,
+        yogurt_bowl_ingredients,
+        sampleSteps,
+        sampleProTip,
+        sampleDescription,
+        28
     ),
     Recipe(
         3,
@@ -47,7 +57,12 @@ val sampleRecipes = listOf(
         listOf("high Fibre", "Gut Friendly"),
         15,
         200,
-        MealType.BREAKFAST
+        MealType.BREAKFAST,
+        yogurt_bowl_ingredients,
+        sampleSteps,
+        sampleProTip,
+        sampleDescription,
+        28
     ),
     Recipe(
         4,
@@ -56,7 +71,12 @@ val sampleRecipes = listOf(
         listOf("High Protein", "Easy to make"),
         15,
         200,
-        MealType.BREAKFAST
+        MealType.BREAKFAST,
+        yogurt_bowl_ingredients,
+        sampleSteps,
+        sampleProTip,
+        sampleDescription,
+        28
     ),
     Recipe(
         5,
@@ -65,7 +85,12 @@ val sampleRecipes = listOf(
         listOf("High Protein", "Quick"),
         50,
         480,
-        MealType.LUNCH
+        MealType.LUNCH,
+        yogurt_bowl_ingredients,
+        sampleSteps,
+        sampleProTip,
+        sampleDescription,
+        28
     ),
     Recipe(
         6,
@@ -74,7 +99,12 @@ val sampleRecipes = listOf(
         listOf("High Fibre", "Easy"),
         30,
         460,
-        MealType.LUNCH
+        MealType.LUNCH,
+        yogurt_bowl_ingredients,
+        sampleSteps,
+        sampleProTip,
+        sampleDescription,
+        28
     ),
     Recipe(
         7,
@@ -83,7 +113,12 @@ val sampleRecipes = listOf(
         listOf("High Protein", "Tasty"),
         45,
         500,
-        MealType.LUNCH
+        MealType.LUNCH,
+        yogurt_bowl_ingredients,
+        sampleSteps,
+        sampleProTip,
+        sampleDescription,
+        28
     ),
     Recipe(
         8,
@@ -92,7 +127,12 @@ val sampleRecipes = listOf(
         listOf("High Protein", "Easy to make"),
         30,
         340,
-        MealType.DINNER
+        MealType.DINNER,
+        yogurt_bowl_ingredients,
+        sampleSteps,
+        sampleProTip,
+        sampleDescription,
+        28
     ),
     Recipe(
         9,
@@ -101,7 +141,12 @@ val sampleRecipes = listOf(
         listOf("High Dinner", "Tasty"),
         40,
         420,
-        MealType.DINNER
+        MealType.DINNER,
+        yogurt_bowl_ingredients,
+        sampleSteps,
+        sampleProTip,
+        sampleDescription,
+        28
     ),
     Recipe(
         10,
@@ -110,7 +155,12 @@ val sampleRecipes = listOf(
         listOf("High Protein", "Tasty"),
         30,
         360,
-        MealType.DINNER
+        MealType.DINNER,
+        yogurt_bowl_ingredients,
+        sampleSteps,
+        sampleProTip,
+        sampleDescription,
+        28
     ),
     Recipe(
         11,
@@ -119,7 +169,12 @@ val sampleRecipes = listOf(
         listOf("Antioxidants", "Quick"),
         5,
         190,
-        MealType.SNACKS
+        MealType.SNACKS,
+        yogurt_bowl_ingredients,
+        sampleSteps,
+        sampleProTip,
+        sampleDescription,
+        28
     ),
     Recipe(
         12,
@@ -128,7 +183,12 @@ val sampleRecipes = listOf(
         listOf("Vitamins", "Quick Energy"),
         15,
         200,
-        MealType.SNACKS
+        MealType.SNACKS,
+        yogurt_bowl_ingredients,
+        sampleSteps,
+        sampleProTip,
+        sampleDescription,
+        28
     ),
     Recipe(
         13,
@@ -137,7 +197,12 @@ val sampleRecipes = listOf(
         listOf("High Protein", "Quick Energy"),
         15,
         100,
-        MealType.SNACKS
+        MealType.SNACKS,
+        yogurt_bowl_ingredients,
+        sampleSteps,
+        sampleProTip,
+        sampleDescription,
+        28
     ),
     Recipe(
         14,
@@ -146,6 +211,11 @@ val sampleRecipes = listOf(
         listOf("Low Calories", "Quick Energy"),
         10,
         130,
-        MealType.SNACKS
+        MealType.SNACKS,
+        yogurt_bowl_ingredients,
+        sampleSteps,
+        sampleProTip,
+        sampleDescription,
+        28
     ),
 )

@@ -2,4 +2,9 @@
     <string name="app_name">TTF</string>
     <string name="what_are_you_eating">What are you eating?</string>
     <string name="fitness_tips">Fitness Tips</string>
+    <string name="ingredients">Ingredients</string>
+    <string name="steps">Steps</string>
+    <string name="pro_tip">Pro Tip</string>
+    <string name="save_to_basket">Save to Basket</string>
+
 </resources>

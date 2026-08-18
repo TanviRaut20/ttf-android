@@ -48,6 +48,10 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.ttf.R
 import com.example.ttf.data.model.Recipe
+import com.example.ttf.data.model.sampleData.sampleDescription
+import com.example.ttf.data.model.sampleData.sampleProTip
+import com.example.ttf.data.model.sampleData.sampleSteps
+import com.example.ttf.data.model.sampleData.yogurt_bowl_ingredients
 import com.example.ttf.presentation.home.mealSection.MealType
 import com.example.ttf.ui.theme.Dimens
 import com.example.ttf.ui.theme.TTFTheme
@@ -207,31 +211,6 @@ fun FavoriteButton(
 
 
 @Composable
-fun RecipeTags(
-    tag: String
-) {
-    Box(
-        modifier = Modifier
-            .background(
-                MaterialTheme.colorScheme.primary.copy(alpha = 0.08f),
-                shape = RoundedCornerShape(50)
-            )
-            .padding(
-                horizontal = 10.dp,
-                vertical = 7.dp
-            )
-    ) {
-        Text(
-            text = tag,
-            color = MaterialTheme.colorScheme.primary,
-            style = MaterialTheme.typography.labelMedium,
-            fontWeight = FontWeight.Medium
-        )
-    }
-}
-
-
-@Composable
 fun RecipeInfo(
     icon: ImageVector,
     text: String,
@@ -286,7 +265,12 @@ fun RecipeCardPreview() {
                 tags = listOf("High Protein", "Gluten Free", "Quick"),
                 preparationTime = 10,
                 calories = 380,
-                mealType = MealType.BREAKFAST
+                mealType = MealType.BREAKFAST,
+                yogurt_bowl_ingredients,
+                sampleSteps,
+                sampleProTip,
+                sampleDescription,
+                28
             )
         )
     }
