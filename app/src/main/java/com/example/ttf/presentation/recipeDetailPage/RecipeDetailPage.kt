@@ -170,12 +170,14 @@ fun RecipeDetailPage(
                     Spacer(modifier = Modifier.height(24.dp))
                 }
             }
+            
+            //Fixed bottom button
+            SaveToBasket(
+                onClick = onSaveToBasket,
+                modifier = Modifier.padding(start = 24.dp, end = 24.dp, bottom = 24.dp)
+            )
         }
 
-            //Fixed bottom button
-        SaveToBasket(
-            onClick = onSaveToBasket
-        )
     }
 }
 

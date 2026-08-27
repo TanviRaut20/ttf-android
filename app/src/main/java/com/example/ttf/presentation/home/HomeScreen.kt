@@ -7,7 +7,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -18,7 +17,6 @@ import com.example.ttf.R
 import com.example.ttf.data.model.FitnessTip
 import com.example.ttf.presentation.home.mealSection.MealSection
 import com.example.ttf.presentation.home.mealSection.MealType
-import com.example.ttf.presentation.navigation.TTFBottomBar
 import com.example.ttf.ui.theme.Dimens
 import com.example.ttf.ui.theme.TTFTheme
 
@@ -48,70 +46,58 @@ fun HomeScreen(
 
     )
 
-
-
-    Scaffold(
-
-        bottomBar = {
-            TTFBottomBar()
-        }
-    ) { padding ->
-        LazyColumn(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(padding)
-        ) {
-            item {
-                HomeTopBar()
-            }
-
-            item {
-                NutritionCard()
-            }
-
-            item {
-                Text(
-                    modifier = Modifier.padding(Dimens.PaddingMedium),
-                    text = stringResource(R.string.what_are_you_eating),
-                    style = MaterialTheme.typography.headlineSmall,
-                    fontWeight = FontWeight.Bold
-                )
-            }
-
-            item {
-                MealSection(
-                    onMealClick = onMealClick
-                )
-                Spacer(modifier = Modifier.height(Dimens.PaddingSmall))
-            }
-
-            item {
-                Text(
-                    modifier = Modifier.padding(Dimens.PaddingMedium),
-                    text = stringResource(R.string.fitness_tips),
-                    style = MaterialTheme.typography.headlineSmall,
-                    fontWeight = FontWeight.Bold
-                )
-            }
-
-            items(fitnessTipsList){ tip ->
-                FitnessTipCard(
-                    title = tip.title ?: "-",
-                    description = tip.description ?: "-",
-                    icon = tip.icon
-                )
-
-                Spacer(modifier = Modifier.height(Dimens.PaddingMedium))
-            }
+    LazyColumn(
+        modifier = Modifier.fillMaxSize()
+    ) {
+        item {
+            HomeTopBar()
         }
 
+        item {
+            NutritionCard()
+        }
+
+        item {
+            Text(
+                modifier = Modifier.padding(Dimens.PaddingMedium),
+                text = stringResource(R.string.what_are_you_eating),
+                style = MaterialTheme.typography.headlineSmall,
+                fontWeight = FontWeight.Bold
+            )
+        }
+
+        item {
+            MealSection(
+                onMealClick = onMealClick
+            )
+            Spacer(modifier = Modifier.height(Dimens.PaddingSmall))
+        }
+
+        item {
+            Text(
+                modifier = Modifier.padding(Dimens.PaddingMedium),
+                text = stringResource(R.string.fitness_tips),
+                style = MaterialTheme.typography.headlineSmall,
+                fontWeight = FontWeight.Bold
+            )
+        }
+
+        items(fitnessTipsList) { tip ->
+            FitnessTipCard(
+                title = tip.title ?: "-",
+                description = tip.description ?: "-",
+                icon = tip.icon
+            )
+
+            Spacer(modifier = Modifier.height(Dimens.PaddingMedium))
+        }
     }
 }
 
 
 @Preview(showBackground = true)
 @Composable
-fun HomeScreenPreview(){
+fun HomeScreenPreview() {
     TTFTheme {
         HomeScreen(
             onMealClick = {
